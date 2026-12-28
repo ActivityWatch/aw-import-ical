@@ -2,3 +2,7 @@
 *.ical
 *.zip
 .*cache
+__pycache__
+.venv
+credentials.json
+token.pickle

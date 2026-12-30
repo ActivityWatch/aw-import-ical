@@ -4,19 +4,25 @@ version = "0.1.0"
 description = "An .ical importer and Google Calendar synchronizer for ActivityWatch"
 authors = ["Erik Bjäreholt <erik@bjareho.lt>"]
 license = "MPL-2.0"
+package-mode = false
 
 [tool.poetry.dependencies]
-python = "^3.7"
-aw-core = "^0.5.0"
-aw-client = "^0.5.0"
-icalendar = "^4.0.7"
+python = "^3.10"
+aw-core = "^0.5.18"
+aw-client = "^0.5.15"
+icalendar = "^6.1"
+recurring-ical-events = "^3.8"
 google-api-python-client = "^2.3.0"
-google-auth-oauthlib = "^0.4.4"
+google-auth-oauthlib = "^1.2"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev.dependencies]
 mypy = "*"
-black = "^21.5b1"
+black = "*"
+pytest = "*"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
